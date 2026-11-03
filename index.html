@@ -167,15 +167,62 @@
 <!-- CONTACT -->
 <section id="contact" class="sec contact">
   <div class="glass contact-box reveal">
-    <h2>Let's talk</h2>
-    <p>I'm open to Full Stack Web Development opportunities, internships and conversations about building web applications. Send me a message and I'll reply as soon as I can.</p>
+    <h2>Let's Connect</h2>
+
+    <p class="contact-intro">
+      Have a project, opportunity or just want to say hello?
+      Feel free to send me a message. I'd love to hear from you!
+    </p>
+
+    <form class="contact-form"
+          action="https://formsubmit.co/odedrajayan@gmail.com"
+          method="POST">
+
+      <input type="hidden" name="_subject"
+             value="New Message from Jayan's Portfolio">
+
+      <input type="hidden" name="_captcha" value="true">
+
+      <input type="text" name="_honey"
+             style="display:none">
+
+      <div class="form-row">
+        <input type="text" name="name"
+               placeholder="Your Full Name"
+               autocomplete="name" required>
+
+        <input type="email" name="email"
+               placeholder="Your Email Address"
+               autocomplete="email" required>
+      </div>
+
+      <input type="text" name="subject"
+             placeholder="Subject" required>
+
+      <textarea name="message" rows="6"
+                placeholder="Write your message here..."
+                required></textarea>
+
+      <button type="submit" class="btn btn-primary">
+        Send Message ↗
+      </button>
+
+    </form>
+
+    <p class="mail-line">
+      Or email me directly: odedrajayan@gmail.com
+    </p>
+
     <div class="actions center">
-      <a class="btn btn-primary" id="mailBtn" data-link="email">Email me</a>
-      <a class="btn btn-ghost" data-link="linkedin" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn btn-ghost" data-link="github" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn btn-ghost" data-link="resume" download>Download resume</a>
+      <a class="btn btn-ghost"
+         data-link="linkedin"
+         target="_blank" rel="noopener">LinkedIn</a>
+
+      <a class="btn btn-ghost"
+         data-link="github"
+         target="_blank" rel="noopener">GitHub</a>
     </div>
-    <p class="mail-line" id="mailLine"></p>
+
   </div>
 </section>
 </main>
