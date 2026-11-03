@@ -1086,6 +1086,42 @@ h1 {
   overflow-wrap: anywhere;
 }
 
+/* Professional Contact Email */
+
+.contact-intro {
+    color: #aab6c8;
+    font-size: 15px;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 15px;
+    letter-spacing: 0.3px;
+}
+
+.email-link {
+    color: #00d9ff;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 5px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.3s ease;
+}
+
+.email-link span {
+    font-size: 17px;
+    transition: transform 0.2s ease;
+}
+
+.email-link:hover {
+    color: #ffffff;
+    text-shadow: 0 0 12px rgba(0, 217, 255, 0.7);
+}
+
+.email-link:hover span {
+    transform: translate(3px, -3px);
+}
+
 /* TABLET */
 
 @media (max-width: 768px) {
