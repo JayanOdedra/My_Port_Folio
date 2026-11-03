@@ -39,9 +39,16 @@ $('#skillGrid').innerHTML = CONFIG.skills.map(([n,c,l],i)=>
 /* ---------- Wire up links from CONFIG ---------- */
 $$('[data-link]').forEach(el=>{
   const key=el.dataset.link, val=CONFIG.links[key];
-  if(key==='email'){
-    el.href=`mailto:${val}`;$('#mailLine').textContent=val;return;
+  if (key === 'email') {
+  el.href = `mailto:${val}`;
+
+  const mailLine = $('#mailLine');
+  if (mailLine) {
+    mailLine.textContent = val;
   }
+
+  return;
+}
   if(val){el.href=val;return}
   if(el.hasAttribute('data-optional')){el.hidden=true;return}   // no demo link = no demo button
   el.setAttribute('aria-disabled','true');el.setAttribute('role','link');
