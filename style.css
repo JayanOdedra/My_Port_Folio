@@ -679,7 +679,7 @@ h1 {
 /* Profile image with subtle rotating ring */
 
 .about-photo {
-    width: clamp(250px,30vw,360px);
+    width: clamp(250px,30vw,435px);
     aspect-ratio: 1;
     padding: 5px;
     justify-self: center;
