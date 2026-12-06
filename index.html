@@ -2,351 +2,583 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d0b1a">
-  <meta name="description" content="Jayan Odedra's portfolio is currently undergoing maintenance.">
-  <title>Maintenance | Jayan Odedra</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap"
-    rel="stylesheet">
-  <style>
-    :root {
-      --bg: #0d0b1a;
-      --bg2: #14102a;
-      --ink: #ece9f8;
-      --mute: #a39fbd;
-      --g: #a78bfa;
-      --c: #f0abfc;
-      --line: rgba(167, 139, 250, .14);
-      --glass: rgba(255, 255, 255, .047);
-      --mono: 'JetBrains Mono', monospace;
-      --sans: 'Space Grotesk', sans-serif
-    }
+    <meta name="google-site-verification" content="W2fjj349L9oOsqpIk6PjQQgAYG2znjO72aNaE1H63HM">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0
-    }
+    <title>Jayan Odedra | Full Stack Web Developer</title>
 
-    body {
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 24px;
-      overflow: hidden;
-      background: radial-gradient(1000px 650px at 80% -10%, rgba(139, 92, 246, .18), transparent), radial-gradient(800px 600px at 0 90%, rgba(236, 72, 153, .10), transparent), var(--bg);
-      color: var(--ink);
-      font-family: var(--sans)
-    }
+    <meta name="description"
+        content="Portfolio of Jayan Odedra, a Computer Engineering student and Full Stack Web Developer working with Django, JavaScript, MongoDB and SQLite.">
 
-    body:before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
-      background-size: 56px 56px;
-      mask-image: radial-gradient(ellipse at center, #000 20%, transparent 85%);
-      animation: grid 18s linear infinite
-    }
+    <meta name="theme-color" content="#060b16">
 
-    @keyframes grid {
-      to {
-        background-position: 56px 56px
-      }
-    }
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
-    .glow {
-      position: fixed;
-      width: 360px;
-      height: 360px;
-      border-radius: 50%;
-      filter: blur(100px);
-      opacity: .22;
-      pointer-events: none;
-      animation: float 8s ease-in-out infinite
-    }
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    .glow.a {
-      background: #8b5cf6;
-      top: -180px;
-      left: -100px
-    }
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap"
+        rel="stylesheet">
 
-    .glow.b {
-      background: #ec4899;
-      right: -150px;
-      bottom: -190px;
-      animation-delay: -4s
-    }
-
-    @keyframes float {
-      50% {
-        transform: translate(25px, -20px)
-      }
-    }
-
-    .card {
-      position: relative;
-      width: min(650px, 76%);
-      padding: clamp(28px, 6vw, 58px);
-      border: 1px solid rgba(255, 255, 255, .11);
-      border-radius: 22px;
-      background: rgba(20, 16, 42, .78);
-      backdrop-filter: blur(16px);
-      box-shadow: 0 25px 90px rgba(0, 0, 0, .35);
-      text-align: center;
-      animation: enter .8s ease both
-    }
-
-    @keyframes enter {
-      from {
-        opacity: 0;
-        transform: translateY(22px)
-      }
-
-      to {
-        opacity: 1;
-        transform: translateY(0)
-      }
-    }
-
-    .top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 42px;
-      font: 12px var(--mono);
-      color: var(--mute);
-      letter-spacing: .06em
-    }
-
-    .logo {
-      font: 700 17px var(--sans);
-      color: var(--ink);
-      letter-spacing: .08em
-    }
-
-    .logo span {
-      color: var(--g)
-    }
-
-    .live {
-      display: flex;
-      align-items: center;
-      gap: 9px
-    }
-
-    .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #f0abfc;
-      box-shadow: 0 0 12px #f0abfc;
-      animation: pulse 1.5s infinite
-    }
-
-    @keyframes pulse {
-      50% {
-        opacity: .35;
-        box-shadow: 0 0 3px #f0abfc
-      }
-    }
-
-    .icon {
-      width: 88px;
-      height: 88px;
-      margin: 0 auto 27px;
-      border: 1px solid rgba(167, 139, 250, .35);
-      border-radius: 24px;
-      display: grid;
-      place-items: center;
-      background: linear-gradient(145deg, rgba(167, 139, 250, .16), rgba(240, 171, 252, .08));
-      box-shadow: 0 0 45px rgba(167, 139, 250, .12);
-      font-size: 38px;
-      animation: floatIcon 4s ease-in-out infinite
-    }
-
-    @keyframes floatIcon {
-      50% {
-        transform: translateY(-8px) rotate(4deg)
-      }
-    }
-
-    .eyebrow {
-      font: 12px var(--mono);
-      letter-spacing: .17em;
-      text-transform: uppercase;
-      color: var(--g);
-      margin-bottom: 15px
-    }
-
-    h1 {
-      font-size: clamp(34px, 7vw, 57px);
-      line-height: 1.08;
-      letter-spacing: -.045em;
-      margin-bottom: 19px
-    }
-
-    h1 span {
-      background: linear-gradient(90deg, var(--g), var(--c));
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent
-    }
-
-    .desc {
-      max-width: 490px;
-      margin: auto;
-      color: var(--mute);
-      font-size: 15px;
-      line-height: 1.85
-    }
-
-    .terminal {
-      margin: 31px auto 0;
-      max-width: 470px;
-      text-align: left;
-      border: 1px solid rgba(255, 255, 255, .1);
-      border-radius: 12px;
-      overflow: hidden;
-      background: rgba(7, 6, 16, .55);
-      font: 12px/1.9 var(--mono);
-      color: var(--mute)
-    }
-
-    .termhead {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      padding: 10px 13px;
-      border-bottom: 1px solid rgba(255, 255, 255, .08);
-      background: rgba(255, 255, 255, .025)
-    }
-
-    .termhead i {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: #a78bfa
-    }
-
-    .termhead i:nth-child(2) {
-      background: #f0abfc
-    }
-
-    .termhead i:nth-child(3) {
-      background: #77718f
-    }
-
-    .termhead span {
-      margin-left: 8px
-    }
-
-    .termbody {
-      padding: 15px 17px
-    }
-
-    .prompt {
-      color: var(--g)
-    }
-
-    .ok {
-      color: #b9a4ff
-    }
-
-    .progress {
-      height: 3px;
-      background: #28213e;
-      border-radius: 5px;
-      margin: 9px 0 0;
-      overflow: hidden
-    }
-
-    .progress span {
-      display: block;
-      height: 100%;
-      width: 68%;
-      background: linear-gradient(90deg, var(--g), var(--c));
-      box-shadow: 0 0 12px var(--g);
-      animation: load 3s ease-in-out infinite alternate
-    }
-
-    @keyframes load {
-      from {
-        width: 35%
-      }
-
-      to {
-        width: 82%
-      }
-    }
-
-    .footer {
-      margin-top: 35px;
-      font: 11px var(--mono);
-      color: #77718f;
-      letter-spacing: .04em
-    }
-
-    @media(max-width:480px) {
-      .top {
-        margin-bottom: 32px
-      }
-
-      .desc {
-        font-size: 14px
-      }
-
-      .terminal {
-        font-size: 10px
-      }
-
-      .card {
-        padding: 27px 20px
-      }
-    }
-
-    @media(prefers-reduced-motion:reduce) {
-
-      *,
-      *:before,
-      *:after {
-        animation: none !important;
-        scroll-behavior: auto !important
-      }
-    }
-  </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
-  <div class="glow a"></div>
-  <div class="glow b"></div>
-  <main class="card">
-    <div class="top">
-      <div class="logo">JAYAN<span>_</span></div>
-      <div class="live"><span class="dot"></span>SYSTEM STATUS: MAINTENANCE</div>
+<body class="is-loading">
+
+    <!-- PRELOADER -->
+
+    <div class="preloader" id="preloader" role="status" aria-live="polite">
+        <div class="pre-box">
+            <pre class="pre-log" id="preLog"></pre>
+            <div class="pre-bar">
+                <span id="preFill"></span>
+            </div>
+            <div class="pre-pct" id="prePct">0%</div>
+        </div>
     </div>
-    <div class="icon" aria-hidden="true">⚙</div>
-    <p class="eyebrow">// currently_updating</p>
-    <h1>Under <span>Maintenance</span></h1>
-    <p class="desc">Hey, thanks for stopping by! I'm currently working on improving my portfolio and making things even
-      better. I'll be back online soon. Thanks for your patience.</p>
-    <section class="terminal" aria-label="Maintenance status">
-      <div class="termhead"><i></i><i></i><i></i><span>jayan@portfolio: ~</span></div>
-      <div class="termbody">
-        <div><span class="prompt">[INFO]</span> Portfolio update in progress...</div>
-        <div><span class="prompt">[STATUS]</span> <span class="ok">Maintenance mode active</span></div>
-        <div><span class="prompt">[NOTE]</span> Please check back soon_</div>
-        <div class="progress"><span></span></div>
-      </div>
-    </section>
-    <footer class="footer">© 2026 JAYAN ODEDRA &nbsp;·&nbsp; FULL STACK WEB DEVELOPER</footer>
-  </main>
+
+    <div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <canvas id="bg" aria-hidden="true"></canvas>
+
+    <div class="grid-bg" aria-hidden="true"></div>
+
+
+    <!-- NAVIGATION -->
+
+    <header class="nav" id="nav">
+
+        <a href="#home" class="logo" aria-label="Jayan Odedra home">
+            JAYAN<span>_</span>
+        </a>
+
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+            <i></i>
+            <i></i>
+            <i></i>
+        </button>
+
+        <nav class="menu" id="menu" aria-label="Main">
+
+            <span class="indicator" id="indicator" aria-hidden="true"></span>
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+
+        <section id="home" class="hero">
+
+            <div class="hero-main">
+
+                <div class="hero-text">
+
+                    <p class="status">
+                        <span class="dot"></span>
+                        Open to Full Stack opportunities
+                    </p>
+
+                    <p class="hello" style="font-size: 26px;">
+                        Hi, I'm Jayan Odedra
+                    </p>
+
+                    <h1 class="glitch" data-text="Full Stack Web Developer">
+                        Full Stack Web Developer
+                    </h1>
+
+                    <p class="typer">
+                        <span class="prompt">&gt;</span>
+                        <span id="typed"></span>
+                        <span class="cursor" aria-hidden="true"></span>
+                    </p>
+
+                    <p class="lead">
+                        Computer Engineering student building scalable,
+                        user-focused web applications. I work across frontend,
+                        backend and databases, and keep improving my technical
+                        and problem-solving skills.
+                    </p>
+
+                    <div class="actions">
+                        <a href="#projects" class="btn btn-primary">
+                            Explore My Work
+                        </a>
+
+                        <a href="#contact" class="btn btn-ghost">
+                            Contact Me
+                        </a>
+                    </div>
+
+                </div>
+
+                
+
+            </div>
+
+            <aside class="term glass" aria-label="Decorative system status panel">
+
+                    <div class="term-head">
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <span>jayan@portfolio: ~</span>
+                    </div>
+
+                    <pre class="term-body" id="termBody" aria-hidden="true"></pre>
+
+                    <p class="sr-only">
+                        Decorative panel showing simulated status messages.
+                        No commands are executed.
+                    </p>
+
+                </aside>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+<section id="about" class="sec about-section">
+
+    <div class="about-layout">
+
+        <!-- LEFT: PROFILE IMAGE -->
+        <div class="about-photo reveal">
+
+            <img
+                src="assets/jayan_portrait.jpeg"
+                alt="Jayan Odedra - Full Stack Web Developer"
+                class="about-profile-image"
+                loading="lazy"
+                decoding="async"
+            >
+
+        </div>
+
+
+        <!-- RIGHT: ABOUT CONTENT -->
+        <div class="about-content reveal">
+
+            <h2>About me</h2>
+
+            <p>
+                I'm pursuing a B.E. in Computer Engineering at
+                Government Engineering College, Palanpur (2023-2027).
+            </p>
+
+            <p>
+                I'm seeking a Full Stack Web Development opportunity
+                where I can apply my skills in frontend and backend
+                development, database management and web technologies,
+                and build scalable, user-focused applications.
+            </p>
+
+            <p>
+                In July 2026 I completed a Cisco Cyber Security
+                Essentials internship, using Nmap and Kali Linux
+                for security analysis and phishing URL detection.
+            </p>
+
+            <ul class="chips">
+                <li>Frontend</li>
+                <li>Backend</li>
+                <li>Databases</li>
+                <li>Cyber security basics</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <!-- SKILLS -->
+
+        <section id="skills" class="sec">
+
+            <h2 class="reveal">Skills and tools</h2>
+
+            <p class="sub reveal">
+                Levels are honest self-assessments:
+                <b>Foundations</b> means I understand the basics,
+                <b>Hands-on</b> means I use it regularly in labs or projects.
+            </p>
+
+            <div class="cards" id="skillGrid"></div>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+
+        <section id="projects" class="sec">
+
+            <h2 class="reveal">Projects</h2>
+
+            <div class="cards two">
+
+                <article class="card glass reveal spot">
+
+                    <span class="tag-type dev-tag">Web development</span>
+
+                    <div class="shot">
+                        <img src="assets/campus pro.jpg" alt="Campus Pro project screenshot" decoding="async">
+                    </div>
+
+                    <h3>Campus Pro Academic Management System</h3>
+
+                    <p>
+                        Built a role-based academic management system for Admin,
+                        Teacher and Student with approval-based registration
+                        and role-based access control. Implemented attendance
+                        and marks modules with Chart.js dashboards, CSV exports
+                        and a printable report card. Added security features:
+                        login lockout, CSRF protection, audit logging in MongoDB.
+                    </p>
+
+                    <ul class="badges">
+                        <li>Python</li>
+                        <li>Django</li>
+                        <li>SQLite</li>
+                        <li>MongoDB</li>
+                        <li>Bootstrap</li>
+                    </ul>
+
+                    <div class="card-actions">
+
+                        <a class="btn btn-ghost sm" data-link="campusRepo" target="_blank" rel="noopener">
+                            GitHub
+                        </a>
+
+                        <a class="btn btn-ghost sm" data-link="campusDemo" target="_blank" rel="noopener" data-optional>
+                            Live demo
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="card glass reveal spot">
+
+                    <span class="tag-type sec-tag">Security</span>
+
+                    <div class="shot">
+                        <img src="assets/phishing url.jpg" alt="Phishing URL project screenshot" decoding="async">
+                    </div>
+
+                    <h3>Phishing URL Detection</h3>
+
+                    <p>
+                        A Flask backend that processes URL inputs and gives
+                        automated classification results. It extracts URL-based
+                        security features to tell legitimate URLs from malicious
+                        ones, with a responsive interface to submit URLs and
+                        view the results.
+                    </p>
+
+                    <ul class="badges">
+                        <li>Python</li>
+                        <li>Flask</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+
+                    <div class="card-actions">
+
+                        <a class="btn btn-ghost sm" data-link="phishingRepo" target="_blank" rel="noopener">
+                            GitHub
+                        </a>
+
+                        <a class="btn btn-ghost sm" data-link="phishingDemo" target="_blank" rel="noopener"
+                            data-optional>
+                            Live demo
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="card glass reveal spot">
+
+                    <span class="tag-type dev-tag">Web development</span>
+
+                    <div class="shot">
+                        <img src="assets/student system.jpg" alt="Student management system project screenshot"
+                            decoding="async">
+                    </div>
+
+                    <h3>Student Management System</h3>
+
+                    <p>
+                        A web-based system built with Django. It supports CRUD
+                        operations for student records, stores data in SQLite,
+                        and has a simple, user-friendly interface built with
+                        HTML, CSS and Bootstrap.
+                    </p>
+
+                    <ul class="badges">
+                        <li>Python</li>
+                        <li>Django</li>
+                        <li>SQLite</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>Bootstrap</li>
+                    </ul>
+
+                    <div class="card-actions">
+
+                        <a class="btn btn-ghost sm" data-link="studentRepo" target="_blank" rel="noopener">
+                            GitHub
+                        </a>
+
+                        <a class="btn btn-ghost sm" data-link="studentDemo" target="_blank" rel="noopener"
+                            data-optional>
+                            Live demo
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPERIENCE -->
+
+        <section id="experience" class="sec">
+
+            <h2 class="reveal">Experience</h2>
+
+            <p class="sub reveal">
+                <b>Cisco Networking Intern</b>,
+                Cyber Security Essentials. 01 July 2026 to 15 July 2026.
+            </p>
+
+            <div class="cards two">
+
+                <article class="card glass reveal spot">
+
+                    <p class="skill-cat">Security analysis</p>
+
+                    <h3>Vulnerability assessment</h3>
+
+                    <p>
+                        Assisted in vulnerability assessment, security analysis
+                        and threat identification using Nmap and Kali Linux.
+                    </p>
+
+                </article>
+
+
+                <article class="card glass reveal spot">
+
+                    <p class="skill-cat">Phishing</p>
+
+                    <h3>Phishing URL analysis</h3>
+
+                    <p>
+                        Analyzed phishing URLs and suspicious security
+                        indicators to identify potential threats.
+                    </p>
+
+                </article>
+
+
+                <article class="card glass reveal spot">
+
+                    <p class="skill-cat">Networking</p>
+
+                    <h3>Network security</h3>
+
+                    <p>
+                        Gained practical exposure to network security,
+                        threat detection and incident analysis.
+                    </p>
+
+                </article>
+
+
+                <article class="card glass reveal spot">
+
+                    <p class="skill-cat">Practice</p>
+
+                    <h3>Security best practices</h3>
+
+                    <p>
+                        Applied cybersecurity best practices during
+                        security analysis and testing.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- EDUCATION -->
+
+        <section id="education" class="sec">
+
+            <h2 class="reveal">Education</h2>
+
+            <div class="cards three">
+
+                <article class="card glass reveal spot">
+
+                    <p class="skill-cat">2023-2027</p>
+
+                    <h3>B.E. Computer Engineering</h3>
+
+                    <p>Government Engineering College Palanpur</p>
+
+                    <span class="lvl hands">CGPA 6.57</span>
+
+                </article>
+
+
+                <article class="card glass reveal spot">
+
+                    <p class="skill-cat">2023</p>
+
+                    <h3>HSC</h3>
+
+                    <p>
+                        Rajshakha Higher Secondary School,
+                        Gujarat Board
+                    </p>
+
+                    <span class="lvl hands">70.72%</span>
+
+                </article>
+
+
+                <article class="card glass reveal spot">
+
+                    <p class="skill-cat">2021</p>
+
+                    <h3>SSC</h3>
+
+                    <p>
+                        Rajshakha Higher Secondary School,
+                        Gujarat Board
+                    </p>
+
+                    <span class="lvl hands">76.33%</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section id="contact" class="sec contact">
+
+            <div class="glass contact-box reveal">
+
+                <h2>Let's Connect</h2>
+
+                <p class="contact-intro">
+                    Have a project, opportunity or just want to say hello?
+                    Feel free to send me a message. I'd love to hear from you!
+                </p>
+
+                <form class="contact-form" action="https://formspree.io/f/mljgzyno" method="POST">
+
+                    <input type="hidden" name="_subject" value="New Message from Jayan's Portfolio">
+
+                    <input type="hidden" name="_captcha" value="false">
+
+                    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+                    <div class="form-row">
+
+                        <input type="text" name="name" placeholder="Your Full Name" autocomplete="name" required>
+
+                        <input type="email" name="email" placeholder="Your Email Address" autocomplete="email" required>
+
+                    </div>
+
+                    <input type="text" name="subject" placeholder="Subject" required>
+
+                    <textarea name="message" rows="6" placeholder="Write your message here..." required></textarea>
+
+                    <button type="submit" class="btn btn-primary">
+                        Send Message ↗
+                    </button>
+
+                </form>
+
+
+                <p class="contact-intro">
+                    Or email me directly:
+
+                    <a href="mailto:odedrajayan@gmail.com" class="email-link">
+                        odedrajayan@gmail.com
+                        <span>↗</span>
+                    </a>
+                </p>
+
+
+                <div class="actions center">
+
+                    <a class="btn btn-ghost" data-link="linkedin" target="_blank" rel="noopener">
+                        LinkedIn
+                    </a>
+
+                    <a class="btn btn-ghost" data-link="github" target="_blank" rel="noopener">
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="foot">
+
+        <p>
+            &copy;
+            <span id="year"></span>
+            Jayan Odedra. Built with HTML, CSS and JavaScript.
+        </p>
+
+    </footer>
+
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+
 </body>
 
 </html>
