@@ -1373,36 +1373,3 @@ h1 {
         width: var(--w);
     }
 }
-
-/* =========================================
-   MOBILE PROJECTS - HORIZONTAL CONTENT
-========================================= */
-
-@media (max-width: 768px) {
-
-    #projects .cards.two {
-        grid-template-columns: 1fr;
-        gap: 18px;
-    }
-
-    #projects .card {
-        display: grid;
-        grid-template-columns: 110px minmax(0, 1fr);
-        align-items: center;
-        gap: 16px;
-        padding: 16px;
-    }
-
-    #projects .card .shot {
-        width: 110px;
-        aspect-ratio: 1 / 1;
-        margin: 0;
-    }
-
-    #projects .card .shot img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-    }
-
-}
