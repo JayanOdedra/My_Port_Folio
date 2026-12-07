@@ -1373,3 +1373,43 @@ h1 {
         width: var(--w);
     }
 }
+
+/* =========================================
+   MOBILE PROJECTS - HORIZONTAL SLIDER
+========================================= */
+
+@media (max-width: 768px) {
+
+    #projects .cards.two {
+        display: grid;
+        grid-template-columns: none;
+        grid-auto-flow: column;
+        grid-auto-columns: 85%;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        gap: 16px;
+        padding: 10px 4px 25px;
+
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+
+        -webkit-overflow-scrolling: touch;
+    }
+
+    #projects .cards.two .card {
+        width: 100%;
+        min-width: 0;
+        scroll-snap-align: center;
+    }
+
+    /* Hide scrollbar */
+    #projects .cards.two::-webkit-scrollbar {
+        display: none;
+    }
+
+    #projects .cards.two {
+        scrollbar-width: none;
+    }
+}
