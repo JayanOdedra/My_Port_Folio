@@ -1375,41 +1375,34 @@ h1 {
 }
 
 /* =========================================
-   MOBILE PROJECTS - HORIZONTAL SLIDER
+   MOBILE PROJECTS - HORIZONTAL CONTENT
 ========================================= */
 
 @media (max-width: 768px) {
 
     #projects .cards.two {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    #projects .card {
         display: grid;
-        grid-template-columns: none;
-        grid-auto-flow: column;
-        grid-auto-columns: 85%;
-
-        overflow-x: auto;
-        overflow-y: hidden;
-
+        grid-template-columns: 110px minmax(0, 1fr);
+        align-items: center;
         gap: 16px;
-        padding: 10px 4px 25px;
-
-        scroll-snap-type: x mandatory;
-        scroll-behavior: smooth;
-
-        -webkit-overflow-scrolling: touch;
+        padding: 16px;
     }
 
-    #projects .cards.two .card {
+    #projects .card .shot {
+        width: 110px;
+        aspect-ratio: 1 / 1;
+        margin: 0;
+    }
+
+    #projects .card .shot img {
         width: 100%;
-        min-width: 0;
-        scroll-snap-align: center;
+        height: 100%;
+        object-fit: cover;
     }
 
-    /* Hide scrollbar */
-    #projects .cards.two::-webkit-scrollbar {
-        display: none;
-    }
-
-    #projects .cards.two {
-        scrollbar-width: none;
-    }
 }
